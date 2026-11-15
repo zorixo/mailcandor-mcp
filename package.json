@@ -1,0 +1,25 @@
+{
+  "name": "mailcandor-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Mailcandor email API: send and read email from Claude, Cursor and other MCP clients",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mailcandor-mcp": "./server.js"
+  },
+  "files": [
+    "server.js",
+    "tools.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "mailcandor": "file:../node",
+    "zod": "^4.6.7"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
