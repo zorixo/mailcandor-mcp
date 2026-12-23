@@ -5,6 +5,6 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { Mailcandor } from 'mailcandor';
 import { registerTools } from './tools.js';
 
-const server = new McpServer({ name: 'mailcandor', version: '0.1.0' });
+const server = new McpServer({ name: 'mailcandor', version: '1.0.0' });
 registerTools(server, new Mailcandor(process.env.MAILCANDOR_API_KEY, { baseUrl: process.env.MAILCANDOR_BASE_URL }));
 await server.connect(new StdioServerTransport());
